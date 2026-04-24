@@ -1,0 +1,52 @@
+package designPattern.composite;
+
+
+
+public abstract class SettoreComponent {
+	
+
+	
+	private int id; 
+	
+	
+
+	
+	
+	public SettoreComponent() {
+		
+	}
+
+
+	public SettoreComponent(int id) {
+		
+		this.setId(id);
+	}
+
+
+	public int getId() {
+		return id;
+	}
+
+
+
+	public void setId(int id) {
+		if(id<=0) {
+			throw new IllegalArgumentException("Errore! Il valore: " + id + "non è valido"); 
+		}
+		this.id = id;
+	}
+	public abstract void add(SettoreComponent settoreComponent); 
+	
+	
+	public abstract SettoreComponent removeSettore(SettoreComponent sc);
+
+
+	@Override
+	public String toString() {
+		return "SettoreComponent :{ id : " + id ;
+	} 
+	
+	
+	
+
+}

@@ -1,0 +1,8 @@
+package designPattern.Observer;
+
+public interface Subject {
+	public Studente attach(Studente s); 
+	public Studente detech(Studente s); 
+	public void notifica(); 
+
+}

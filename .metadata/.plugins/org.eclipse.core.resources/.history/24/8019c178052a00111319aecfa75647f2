@@ -1,0 +1,8 @@
+package designPattern.composite;
+
+public class LeafException extends Exception {
+	public LeafException(String msg) {
+		super(msg); 
+	}
+
+}

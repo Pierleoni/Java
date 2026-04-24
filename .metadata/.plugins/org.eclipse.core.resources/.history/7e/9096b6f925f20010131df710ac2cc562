@@ -1,0 +1,97 @@
+package hotel;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class test {
+	// 1. Calcola il numero totale di posti letto dell’hotel
+
+	static int calcolaNumeriPosti(ArrayList<Room> hotel){
+		int tot = 0;
+		for (Room room : hotel) {
+			tot+=room.getNumeroPostiLetto();
+			
+		}
+		return tot; 
+	};
+	
+	// 2. Calcola il numero totale di posti letto per piano
+	static int calcolaNumeriPostiPerPiano(ArrayList<Room> hotel) {
+		
+		int totalePosti = 0; 
+		int totalePostiPrimoPiano = 0; 
+		int totalePostiSecPiano = 0; 
+		for (Room room : hotel) {
+			totalePosti+=room.getNumeroPostiLetto();
+			if(room.getPiano() == 1) {
+				totalePostiPrimoPiano+=room.getNumeroPostiLetto();
+				return totalePostiPrimoPiano;
+			}else if(room.getPiano()==2) {
+				totalePostiSecPiano+=room.getNumeroPostiLetto();
+				return totalePostiSecPiano;
+			}else {
+				totalePosti+=room.getNumeroPostiLetto();
+				 
+			}
+			
+		}
+		return totalePosti;
+		
+	};
+
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		// camera doppia N. 100 al primo piano 
+		Room cameraDoppia = new Room(100, 1, 2);
+//		System.out.println(r1.getNumero());
+		//Camera tripla N. 112 al primo piano
+		Room cameraTripla = new Room(112, 1, 3); 
+		
+		//Camera doppia N. 124 al primo piano
+		Room cameraDoppia1 = new Room(124, 1, 2);
+		
+		//Camera tripla N. 111 al primo piano
+		Room cameraTripla1 = new Room(111, 1,3);
+		
+		//Camera quadrupla N. 201 al secondo piano
+		Room cameraQuadrupla = new Room(201, 2, 4); 
+		
+		// Camera quadrupla N. 210  al secondo piano
+		Room cameraQuadrupla1 = new Room(210, 2,4);
+		
+		//Camera doppia N. 205 al secondo piano
+		Room cameraDoppia2 = new Room(205,2,2); 
+		
+		//Camera tripla N. 222 al secondo piano
+		Room cameraTripla2 = new Room(222, 2,3);
+		
+		ArrayList<Room> hotel = new ArrayList<Room>();
+		
+		hotel.addAll(List.of(
+				
+				cameraDoppia,
+		        cameraTripla,
+		        cameraDoppia1,
+		        cameraTripla1,
+		        cameraQuadrupla,
+		        cameraQuadrupla1,
+		        cameraDoppia2,
+		        cameraTripla2
+				
+				));
+		
+		
+//		int tot = 0;
+//		for (Room room : hotel) {
+//			tot+=room.getNumeroPostiLetto();
+//			
+//		}
+//		System.out.println("Totale posti letto:" + tot);
+//		
+		
+		System.out.println("Totale posti letto:" + calcolaNumeriPosti(hotel));
+		System.out.println(calcolaNumeriPostiPerPiano(hotel));
+	}
+
+}

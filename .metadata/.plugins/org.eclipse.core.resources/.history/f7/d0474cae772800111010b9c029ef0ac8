@@ -1,0 +1,7 @@
+package designPattern.factory;
+
+public interface Prodotto {
+
+	public double getCosto();
+	public double getPrezzo();
+}

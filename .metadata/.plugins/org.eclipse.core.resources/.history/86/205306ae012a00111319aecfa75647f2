@@ -1,0 +1,61 @@
+package designPattern.composite;
+
+import java.util.List;
+
+public class SettoreComposite extends SettoreComponent {
+	private int id; 
+	private List<SettoreComponent> contiene;
+	
+
+	public SettoreComposite() {
+		
+	}
+
+
+
+	public SettoreComposite(int id,List<SettoreComponent> contiene) {
+		super(id);
+		this.contiene = contiene; 
+		
+	}
+
+	
+	
+	
+
+
+	
+	
+	public List<SettoreComponent> getContiene() {
+		return contiene;
+	}
+
+
+
+	@Override
+	public void add(SettoreComponent settoreComponent) {
+		this.getContiene().add(settoreComponent); 
+		
+
+	}
+
+	@Override
+	public SettoreComponent removeSettore(SettoreComponent sc) {
+		int index = this.getContiene().indexOf(sc); 
+		if(index == -1) {
+			throw new NullPointerException("Errore! Indice fuori bounds");  
+		}
+		return this.getContiene().remove(index);
+	}
+
+
+
+	@Override
+	public String toString() {
+		// TODO Auto-generated method stub
+		return  super.toString() + "id :" + id ;
+	}
+	
+	
+
+}

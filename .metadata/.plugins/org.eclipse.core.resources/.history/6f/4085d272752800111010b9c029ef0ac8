@@ -1,0 +1,36 @@
+package factoryMetohdJDBC.dao;
+
+import java.util.List;
+
+public class CSVExporter implements DataExport {
+	
+	private static CSVExporter instanceCsvExporter;
+	
+	private CSVExporter() {
+		
+	}
+	
+	public static CSVExporter getInstance() {
+		if(instanceCsvExporter == null) {
+			instanceCsvExporter = new CSVExporter(); 
+			
+		}
+		return instanceCsvExporter; 
+	}
+	
+	
+
+	@Override
+	public void export(List<String> data, String fileName) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public String getMime() {
+		// TODO Auto-generated method stub
+		return "text/cvs";
+	}
+	
+
+}

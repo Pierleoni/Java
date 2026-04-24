@@ -1,0 +1,59 @@
+package designPattern.composite;
+
+import java.util.List;
+
+public class SettoreComposite extends SettoreComponent {
+	private int id; 
+	
+	
+	
+
+	public SettoreComposite(List<SettoreComponent> contiene,int id) {
+		super(contiene);
+		this.setId(id);
+	}
+
+	
+	
+	public int getId() {
+		return id;
+	}
+
+
+
+	public void setId(int id) {
+		if(id<=0) {
+			throw new IllegalArgumentException("Errore! Il valore: " + id + "non è valido"); 
+		}
+		this.id = id;
+	}
+
+
+
+	@Override
+	public void add(SettoreComponent settoreComponent) {
+		this.getContiene().add(settoreComponent); 
+		
+
+	}
+
+	@Override
+	public SettoreComponent removeSettore(SettoreComponent sc) {
+		int index = this.getContiene().indexOf(sc); 
+		if(index == -1) {
+			return null; 
+		}
+		return this.getContiene().remove(index);
+	}
+
+
+
+	@Override
+	public String toString() {
+		// TODO Auto-generated method stub
+		return  super.toString() + "id :" + id ;
+	}
+	
+	
+
+}

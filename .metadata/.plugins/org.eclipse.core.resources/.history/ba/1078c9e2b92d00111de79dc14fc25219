@@ -1,0 +1,32 @@
+package com.spring.staticheCalcolo.component;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class ReportFrequenza {
+	private int frequenzaUso = 0; 
+	
+	public ReportFrequenza() {}
+
+	public ReportFrequenza(int frequenzaUso) {
+		this.frequenzaUso = frequenzaUso;
+	}
+
+	public int getFrequenzaUso() {
+		return frequenzaUso;
+	}
+
+	public void setFrequenzaUso(int frequenzaUso) {
+		if(frequenzaUso<0) {
+			frequenzaUso = 0; 
+		}
+		this.frequenzaUso = frequenzaUso;
+	}
+	
+	
+	
+	
+	
+	
+
+}

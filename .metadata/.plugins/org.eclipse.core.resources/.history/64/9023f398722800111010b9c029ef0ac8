@@ -1,0 +1,22 @@
+package factoryMetohdJDBC.dto;
+
+public class CategoriaDTO {
+	private int id; 
+	private String description;
+	public CategoriaDTO(int id, String description) {
+		
+		this.id = id;
+		this.description = description;
+	}
+	public CategoriaDTO(String description) {
+		
+		this.description = description;
+	}
+	
+	
+	
+	
+	
+	
+
+}

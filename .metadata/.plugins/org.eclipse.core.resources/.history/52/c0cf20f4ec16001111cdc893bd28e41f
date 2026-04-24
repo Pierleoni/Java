@@ -1,0 +1,28 @@
+package esempi.java;
+
+import java.time.LocalDate;
+import java.time.Month;
+
+public class Test {
+
+	public static void main(String[] args) throws StringBoundException {
+		// TODO Auto-generated method stub
+		LocalDate d =  LocalDate.of(1999, Month.JUNE, 04); 
+		int bornYear = d.getYear();
+		LocalDate d1 = LocalDate.of(2010, Month.OCTOBER, 03); 
+		int dataImm  = d1.getYear(); 
+		Studente s = new Studente("Marco", "Travaglio", bornYear, "MRCTVG99H04H620A", "001235", dataImm );
+		
+		System.out.println(s);
+		
+		
+		Professore p = new Professore("Mario", "Rossi", 1980, "MRARSS80E07H501S", 1200, 2000);
+		
+		System.out.println(p);
+		
+		System.out.println(p.calcolaAnniServiziRimanenti()); 
+		System.out.println(p.salarioAnnuo());
+		
+	}
+
+}

@@ -1,0 +1,56 @@
+package esempi.java;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Universita {
+	
+	private Map<String, Studente> mappaStudenti = new HashMap<String, Studente>(); 
+	
+	private Map<String, Professore> mappaProfessori = new HashMap<String, Professore>();
+
+	public Map<String, Studente> getMappaStudenti() {
+		return mappaStudenti;
+	}
+
+	public Map<String, Professore> getMappaProfessori() {
+		return mappaProfessori;
+	}
+	
+	// metodo che aggiunge uno 
+	public void iscrizione (Studente s){
+		
+		if(s.calcolaEta()<18) {
+			throw new IllegalArgumentException("Errore! Lo studente non può iscriversi all'ateneo");
+		}
+		if(mappaStudenti.containsKey(s.getMatricola())) {
+			throw new DuplicateObjectException(); 
+			 
+		}
+		 mappaStudenti.put(s.getMatricola(), s); 
+		 
+		 
+	}
+	
+	
+	// metodo per assumere una docente universitario
+	// prende come parametro un oggetto Professore in input
+	public void assunzione(Professore p) {
+		
+		if(p.calcolaEta()<30) {
+			throw new IllegalArgumentException("Errore! Il professore non può essere assunto."); 
+		}
+		if(mappaProfessori.containsKey(p.getCf()))
+			throw new DuplicateObjectException(); 
+		
+		mappaProfessori.put(p.getCf(), p); 
+		
+		
+	}
+	
+	
+	
+	
+	
+	
+}

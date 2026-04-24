@@ -1,0 +1,12 @@
+package designPattern.composite;
+
+
+
+public class test {
+
+	public static void main(String[] args) {
+		SettoreComponent sc = new SettoreComposite(); 
+
+	}
+
+}

@@ -1,0 +1,77 @@
+package com.spring.staticheCalcolo.component;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class ReportFrequenza {
+	private int contatoreSomma = 0; 
+	private int contatoreSottrazione = 0; 
+	private int contatoreDivisione = 0; 
+	private int contatoreMoltiplicazione = 0; 
+	
+	public ReportFrequenza() {}
+
+	public ReportFrequenza(int contatoreSomma, int contatoreSottrazione, int contatoreDivisione,
+			int contatoreMoltiplicazione) {
+	
+		this.setContatoreSomma(contatoreSomma);
+		this.setContatoreSottrazione(contatoreSottrazione);
+		this.setContatoreDivisione(contatoreDivisione);
+		this.setContatoreMoltiplicazione(contatoreMoltiplicazione);
+	}
+
+	public int getContatoreSomma() {
+		return contatoreSomma;
+	}
+
+	public void setContatoreSomma(int contatoreSomma) {
+		if (contatoreSomma<0) {
+			contatoreSomma = 0; 
+		}
+		this.contatoreSomma = contatoreSomma;
+	}
+
+	public int getContatoreSottrazione() {
+		return contatoreSottrazione;
+	}
+
+	public void setContatoreSottrazione(int contatoreSottrazione) {
+		if(contatoreSottrazione<0) {
+			contatoreSottrazione = 0; 
+		}
+		this.contatoreSottrazione = contatoreSottrazione;
+	}
+
+	public int getContatoreDivisione() {
+		return contatoreDivisione;
+	}
+
+	public void setContatoreDivisione(int contatoreDivisione) {
+		if(contatoreDivisione<0) {
+			contatoreDivisione = 0; 
+		}
+		this.contatoreDivisione = contatoreDivisione;
+	}
+
+	public int getContatoreMoltiplicazione() {
+		return contatoreMoltiplicazione;
+	}
+
+	public void setContatoreMoltiplicazione(int contatoreMoltiplicazione) {
+		if(contatoreMoltiplicazione<0) {
+			contatoreMoltiplicazione = 0; 
+		}
+		this.contatoreMoltiplicazione = contatoreMoltiplicazione;
+	}
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+
+}

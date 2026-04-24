@@ -1,0 +1,5 @@
+package com.spring.staticheCalcolo.entity;
+
+public enum TipoOperazione {
+
+}

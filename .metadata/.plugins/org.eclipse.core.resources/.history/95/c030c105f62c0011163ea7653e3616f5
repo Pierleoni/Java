@@ -1,0 +1,48 @@
+package com.spring.staticheCalcolo.service;
+
+import org.springframework.stereotype.Service;
+
+import com.spring.staticheCalcolo.entity.TipoOperazione;
+
+@Service
+public class StaticheCalcoloImpl implements StaticheCalcoloService {
+
+	
+	
+	
+	@Override
+	public double calcola(int n1, int n2, TipoOperazione tipo) {
+		
+		switch (tipo) {
+		case SOMMA: {
+			
+			return n1+n2;
+			break; 
+		}
+		case SOTTRAZIONE: {
+			return n1-n2; 
+			break; 
+		}
+		case DIVISIONE: {
+			try {
+				
+				return n1/n2; 
+			} catch (ArithmeticException e) {
+				System.out.println("Errore! La divisione per: " + n2 + " non è ammessa");
+			}
+			break; 
+		}
+		case MOLTIPLICAZIONE: {
+			return n1*n2; 
+			break; 
+		}
+		default:
+			throw new IllegalArgumentException("Unexpected value: " + tipo);
+		}
+		
+		
+		
+		return 0;
+	}
+
+}

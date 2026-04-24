@@ -1,0 +1,19 @@
+package com.spring.staticheCalcolo.service;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class StaticheCalcoloImpl implements StaticheCalcoloService {
+
+	
+	
+	
+	@Override
+	public double calcola(int n1, int n2, String tipoOperazione) {
+		if (tipoOperazione.equals("somma")) {
+			return n1+n2; 
+		}
+		return 0;
+	}
+
+}

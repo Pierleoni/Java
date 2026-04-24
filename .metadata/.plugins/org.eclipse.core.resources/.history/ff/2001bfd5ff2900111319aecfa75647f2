@@ -1,0 +1,17 @@
+package designPattern.composite;
+
+public class Zona extends SettoreComponent {
+
+	@Override
+	public void add(SettoreComponent settoreComponent) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public SettoreComponent removeSettore(SettoreComponent sc) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

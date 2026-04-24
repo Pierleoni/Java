@@ -1,0 +1,21 @@
+package com.spring.staticheCalcolo.dao;
+
+import java.util.List;
+
+import com.spring.staticheCalcolo.entity.TipoOperazione;
+
+public class DAOStaticheImpl implements DAOStatiche {
+
+	@Override
+	public List<Integer> frequenzaUsoOperazioni() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public int usoOperazione(TipoOperazione tipo) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

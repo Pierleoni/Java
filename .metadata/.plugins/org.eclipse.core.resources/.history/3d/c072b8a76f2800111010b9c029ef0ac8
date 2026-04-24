@@ -1,0 +1,5 @@
+package factoryMetohdJDBC.database;
+
+public class Database {
+
+}

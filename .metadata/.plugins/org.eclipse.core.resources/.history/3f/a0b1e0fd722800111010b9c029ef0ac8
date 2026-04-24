@@ -1,0 +1,9 @@
+package factoryMetohdJDBC.dto;
+
+public class CittaDTO {
+	private String nomeCitta; 
+	private String regione; 
+	
+	
+
+}

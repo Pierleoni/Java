@@ -1,0 +1,43 @@
+package designPattern.Observer;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Timer extends Thread implements Subject {
+	// lista degli studenti osservatori
+	private List<Observer> observers = new ArrayList<Observer>();  
+	
+	// durata del test
+	private int durata; 
+	
+	// questo attributo rappresenta lo stato dell'oggetto
+	private boolean tempoScaduto = false; 
+	
+	public Timer(int durata) {
+		this.durata = durata; 
+	}
+	
+	
+	
+	// metodo per aggiungere uno Observer(aka Studente)
+	@Override
+	public void attach(Observer o) {
+		observers.add(o);
+		System.out.println("Studente aggiunto, totale: " + observers.size());
+		
+		return null;
+	}
+
+	@Override
+	public void detech(Observer o) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void notifyObserver() {
+		// TODO Auto-generated method stub
+
+	}
+
+}

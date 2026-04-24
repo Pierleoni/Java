@@ -1,0 +1,15 @@
+package esempi.java;
+
+import java.time.LocalDate;
+
+import java.time.Month;
+
+public class Test {
+
+	public static void main(String[] args) throws StringBoundException {
+		// TODO Auto-generated method stub
+		
+		
+	}
+
+}

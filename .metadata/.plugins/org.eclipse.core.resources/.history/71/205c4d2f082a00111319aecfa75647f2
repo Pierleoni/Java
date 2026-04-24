@@ -1,0 +1,15 @@
+package designPattern.composite;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class test {
+
+	public static void main(String[] args) {
+		List<SettoreComponent> listaSC = new ArrayList<SettoreComponent>(); 
+		SettoreComponent sc = new SettoreComposite(1, listaSC); 
+		System.out.println(sc.toString()); 
+
+	}
+
+}

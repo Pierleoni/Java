@@ -1,0 +1,9 @@
+package com.spring.staticheCalcolo.mapper;
+
+import com.spring.staticheCalcolo.entity.OperazioneMatematica;
+
+public class Mapper {
+	
+	public static OperazioneMatematica daDTOAEntity(OperazioneMatematicaDTO)
+
+}

@@ -1,0 +1,21 @@
+package com.spring.staticheCalcolo.dao;
+
+import java.util.Map;
+
+import com.spring.staticheCalcolo.entity.TipoOperazione;
+
+public class DAOStatische {
+	Map<TipoOperazione, Integer> mappaStatistiche;
+
+	public DAOStatische(Map<TipoOperazione, Integer> mappaStatistiche) {
+		
+		this.mappaStatistiche = mappaStatistiche;
+	}
+
+	public Map<TipoOperazione, Integer> getMappaStatistiche() {
+		return mappaStatistiche;
+	} 
+	
+	
+
+}

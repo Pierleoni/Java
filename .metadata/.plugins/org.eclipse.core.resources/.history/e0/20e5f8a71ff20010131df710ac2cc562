@@ -1,0 +1,12 @@
+package hotel;
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		// 1. camera doppia N. 100 al primo piano 
+		Room r1 = new Room(100, 1, 2);
+		System.out.println(r1.getNumero());
+	}
+
+}

@@ -1,0 +1,27 @@
+package designPattern.composite;
+
+import java.util.List;
+
+public abstract class SettoreComponent {
+	private List<SettoreComponent> contiene;
+
+	
+	public SettoreComponent() {
+		
+	}
+
+
+	public SettoreComponent(List<SettoreComponent> contiene) {
+		
+		this.contiene = contiene;
+	}
+
+
+	public List<SettoreComponent> getContiene() {
+		return contiene;
+	} 
+	
+	public abstract void add(SettoreComponent settoreComponent); 
+	
+
+}

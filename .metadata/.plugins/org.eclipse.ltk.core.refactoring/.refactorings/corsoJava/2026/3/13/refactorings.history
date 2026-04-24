@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;corsoJava&apos;&#x0D;&#x0A;- Original project: &apos;corsoJava&apos;&#x0D;&#x0A;- Original element: &apos;corsoJava/src/designPattern.factoryMethod&apos;" description="Delete element" element1="/src&lt;designPattern.factoryMethod" element2="/src&lt;designPattern" elements="2" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1774462876088" subPackages="false" version="1.0"/>
+</session>

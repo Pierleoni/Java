@@ -1,0 +1,5 @@
+package factoryMetohdJDBC.dto;
+
+public class CategoriaDTO {
+
+}

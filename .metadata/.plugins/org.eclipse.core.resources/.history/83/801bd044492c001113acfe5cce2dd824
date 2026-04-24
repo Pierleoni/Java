@@ -1,0 +1,23 @@
+package designPattern.Observer;
+
+public class Timer extends Thread implements Subject {
+
+	@Override
+	public Observer attach(Observer o) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Observer detech(Observer o) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void notifyObserver() {
+		// TODO Auto-generated method stub
+
+	}
+
+}

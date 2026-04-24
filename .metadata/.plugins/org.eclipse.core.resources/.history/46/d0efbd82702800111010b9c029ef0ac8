@@ -1,0 +1,5 @@
+package factoryMetohdJDBC.dao;
+
+public interface DataExport {
+
+}

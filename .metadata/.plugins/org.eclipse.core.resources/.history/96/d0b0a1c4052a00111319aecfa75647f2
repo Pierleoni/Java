@@ -1,0 +1,46 @@
+package designPattern.composite;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Zona extends SettoreComponent {
+	private List<String> posti = new ArrayList<String>(); 
+	
+
+	public Zona(int id,List<String> posti) {
+		super(id);
+		this.posti = posti;
+	}
+
+	
+	
+	public List<String> getPosti() {
+		return posti;
+	}
+
+
+
+	@Override
+	public void add(SettoreComponent sc) throws LeafException {
+		if(this instanceof Zona) {
+			throw new LeafException("Errore! La zona non può aggiungere zone o posti"); 
+			
+		}
+	}
+
+
+
+	@Override
+	public boolean removeSettore(SettoreComponent sc) throws LeafException{
+		if(this instanceof Zona) {
+			throw new LeafException("Errore! La zona non può aggiungere zone o posti"); 
+			
+		}
+	}
+
+
+
+	
+
+
+}

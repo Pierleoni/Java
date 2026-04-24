@@ -1,0 +1,106 @@
+package designPattern.Observer;
+
+public class StudenteImpl  extends Thread implements Observer {
+	
+	private String nome, cognome;
+	private int annoNascita; 
+	private int risposte = 0; 
+	private boolean testTerminato = false; 
+	private Timer t; 
+	
+	
+	
+	
+	public StudenteImpl(String nome, String cognome, int annoNascita, Timer t) {
+		
+		this.setNome(nome);
+		this.setCognome(cognome);
+		
+		this.setAnnoNascita(annoNascita);
+		this.t = t; 
+		
+	}
+
+
+	public String getNome() {
+		return nome;
+	}
+
+
+	public void setNome(String nome) {
+		if(nome==null||nome.equals("")) {
+			throw new NullPointerException("Errore! Il campo \"Nome\" è vuoto. "); 
+		}
+		this.nome = nome;
+	}
+
+
+
+
+
+	public String getCognome() {
+		return cognome;
+	}
+
+
+
+
+
+	public void setCognome(String cognome) {
+		if(cognome==null||cognome.equals("")) {
+			throw new NullPointerException("Errore! Il campo \"Cognome\" è vuoto. "); 
+		}
+		this.cognome = cognome;
+	}
+
+
+
+
+
+
+
+
+	public int getAnnoNascita() {
+		return annoNascita;
+	}
+
+
+
+
+
+	public void setAnnoNascita(int annoNascita) {
+		if(annoNascita<=1900) {
+			throw new IllegalArgumentException("Errore! Il valore: " + annoNascita + " non è valido"); 
+		}
+		this.annoNascita = annoNascita;
+	}
+
+
+
+
+
+	public Timer getT() {
+		return t;
+	}
+
+
+
+
+
+	public int getRisposte() {
+		return risposte;
+	}
+
+
+	public boolean isTestTerminato() {
+		return testTerminato;
+	}
+
+
+	@Override
+	public void update() {
+		System.out.println("Il Test ha inizio... ORA!!!!");
+		
+	}
+
+}

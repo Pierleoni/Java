@@ -1,0 +1,32 @@
+package com.spring.universita.controller;
+
+import java.util.List;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.spring.universita.dto.ProfessoreDTO;
+import com.spring.universita.service.ProfessoreService;
+@RestController
+@RequestMapping(path="/home")
+public class ProfessoreController {
+	ProfessoreService service = new ProfessoreService(); 
+	@PostMapping(path="/registra", consumes="application/json")
+	public boolean registra(ProfessoreDTO dto) {
+		return service.insert(dto); 
+	}
+	
+	@GetMapping(path="/cerca/{id}", produces="application/json")
+	public ProfessoreDTO cerca(int id) {
+		return service.cercaProfPerId(id); 
+	}
+	
+	
+	@GetMapping(path="/professori", produces="application/json")
+	public List<ProfessoreDTO> selectAll(){
+		return service.selezionaProfessori(); 
+	}
+
+}

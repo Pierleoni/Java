@@ -1,0 +1,45 @@
+package esempi.java;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Universita {
+	
+	private Map<String, Studente> mappaStudenti = new HashMap<String, Studente>(); 
+	
+	private Map<String, Professore> mappaProfessori = new HashMap<String, Professore>();
+
+	public Map<String, Studente> getMappaStudenti() {
+		return mappaStudenti;
+	}
+
+	public Map<String, Professore> getMappaProfessori() {
+		return mappaProfessori;
+	}
+	
+	
+	public void iscrizione (Studente s){
+		if(mappaStudenti.containsKey(s.getMatricola())) {
+			throw new DuplicateObjectException(); 
+			 
+		}
+		 mappaStudenti.put(s.getMatricola(), s); 
+		 
+		 
+	}
+	
+	public void assunzione(Professore p) {
+		if(mappaProfessori.containsKey(p.getCf()))
+			throw new DuplicateObjectException(); 
+		
+		mappaProfessori.put(p.getCf(), p); 
+		
+		
+	}
+	
+	
+	
+	
+	
+	
+}

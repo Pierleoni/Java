@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=corsoJava/src&lt;cartoleria{Cliente.java[Cliente" modifiers="1025" timestamp="1767783441555"/>
+    <typeInfo handle="=corsoJava/src&lt;bankAccount{BankAccount.java[BankAccount" modifiers="1" timestamp="1768048065836"/>
+    <typeInfo handle="=corsoJava/src&lt;arcaNoe{Animale.java[Animale" modifiers="513" timestamp="1768912502658"/>
+    <typeInfo handle="=corsoJava/src&lt;arcaNoe{AnimaleTerrestre.java[AnimaleTerrestre" modifiers="1025" timestamp="1768913766410"/>
+    <typeInfo handle="=corsoJava/src&lt;arcaNoe{AnimaleVolatile.java[AnimaleVolatile" modifiers="1025" timestamp="1768913065386"/>
+    <typeInfo handle="=corsoJava/src&lt;museo{Opera.java[Opera" modifiers="1025" timestamp="1771943365730"/>
+    <typeInfo handle="=corsoJava/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`jdk.jdi=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/module=/true=/&lt;com.sun.tools.jdi(JDWP$Event$Composite$Events$Exception.class[Exception" modifiers="8" timestamp="1762325304000"/>
+    <typeInfo handle="=corsoJava/src&lt;studioMedico{Persona.java[Persona" modifiers="1025" timestamp="1769705729816"/>
+    <typeInfo handle="=corsoJava/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/module=/true=/&lt;java.lang(Object.class[Object" modifiers="33" timestamp="1762325304000"/>
+    <typeInfo handle="=corsoJava/src&lt;lambda{Criterio.java[Criterio" modifiers="513" timestamp="1770649769007"/>
+    <typeInfo handle="=corsoJava/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/module=/true=/&lt;java.lang(Runnable.class[Runnable" modifiers="1537" timestamp="1762325304000"/>
+    <typeInfo handle="=corsoJava/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/module=/true=/&lt;java.lang(Exception.class[Exception" modifiers="33" timestamp="1762325304000"/>
+    <typeInfo handle="=corsoJava/src&lt;adapter{Dipendente.java[Dipendente" modifiers="513" timestamp="1771412038998"/>
+    <typeInfo handle="=corsoJava/src&lt;esercizioPatternAdapter{PaymentProcessor.java[PaymentProcessor" modifiers="513" timestamp="1771416856533"/>
+    <typeInfo handle="=corsoJava/src&lt;politicheDiSconto{Sconto.java[Sconto" modifiers="513" timestamp="1771500891358"/>
+    <typeInfo handle="=corsoJava/src&lt;traghetto{Veicolo.java[Veicolo" modifiers="1025" timestamp="1771770906326"/>
+    <typeInfo handle="=corsoJava/src&lt;carello.eCommerce{Prodotto.java[Prodotto" modifiers="1" timestamp="1771948173276"/>
+    <typeInfo handle="=corsoJava/src&lt;esempi.java{Persona.java[Persona" modifiers="1025" timestamp="1772536796671"/>
+    <typeInfo handle="=corsoJava/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/module=/true=/&lt;java.lang(Throwable.class[Throwable" modifiers="33" timestamp="1762325304000"/>
+    <typeInfo handle="=springOne/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.base.music{Instruments.java[Instruments" modifiers="513" timestamp="1772704135526"/>
+    <typeInfo handle="=springOne/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`java.instrument=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/maven.pomderived=/true=/&lt;java.lang.instrument(Instrumentation.class[Instrumentation" modifiers="1537" timestamp="1762325304000"/>
+    <typeInfo handle="=springProdotti/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.spring.prodotti.dao{DAOProdotti.java[DAOProdotti" modifiers="513" timestamp="1772709555580"/>
+    <typeInfo handle="=springProdotti/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.spring.prodotti.service{ProdottoService.java[ProdottoService" modifiers="513" timestamp="1772710310738"/>
+    <typeInfo handle="=springRubricaTelefonica/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/maven.pomderived=/true=/&lt;java.lang(RuntimeException.class[RuntimeException" modifiers="33" timestamp="1762325304000"/>
+    <typeInfo handle="=springRubricaTelefonica/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.spring.rubricaTelefonica.dao{DAORubricaTelefonica.java[DAORubricaTelefonica" modifiers="513" timestamp="1774004345009"/>
+    <typeInfo handle="=springRubricaTelefonica/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.spring.rubricaTelefonica.service{RubricaService.java[RubricaService" modifiers="513" timestamp="1774103322302"/>
+    <typeInfo handle="=springReportProd/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.spring.ReportProdotti.dao{DAOReportProdotti.java[DAOReportProdotti" modifiers="513" timestamp="1774108184174"/>
+    <typeInfo handle="=springReportProd/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.spring.ReportProdotti.Service{ReportService.java[ReportService" modifiers="513" timestamp="1774258645811"/>
+    <typeInfo handle="=springReportProd/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`jdk.javadoc=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/maven.pomderived=/true=/&lt;jdk.javadoc.doclet(Reporter.class[Reporter" modifiers="1537" timestamp="1762325304000"/>
+    <typeInfo handle="=factoryMetohdJDBC/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;factoryMetohdJDBC.dao{DataExport.java[DataExport" modifiers="513" timestamp="1774459912014"/>
+    <typeInfo handle="=corsoJava/src&lt;designPattern.composite{SettoreComponent.java[SettoreComponent" modifiers="1025" timestamp="1774633917384"/>
+    <typeInfo handle="=corsoJava/src&lt;designPattern.Observer{Subject.java[Subject" modifiers="513" timestamp="1774949787488"/>
+    <typeInfo handle="=corsoJava/C:\/Users\/Project Lead\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\/jre\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/21\/docs\/api\/=/=/module=/true=/&lt;java.lang(Thread.class[Thread" modifiers="33" timestamp="1762325304000"/>
+    <typeInfo handle="=springStaticheCalcolo/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.spring.staticheCalcolo.dao{DAOStatiche.java[DAOStatiche" modifiers="513" timestamp="1775043069395"/>
+    <typeInfo handle="=springStaticheCalcolo/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.spring.staticheCalcolo.service{StatisticheService.java[StatisticheService" modifiers="513" timestamp="1775043905794"/>
+</typeInfoHistroy>

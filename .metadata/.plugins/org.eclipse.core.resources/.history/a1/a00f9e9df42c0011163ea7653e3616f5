@@ -1,0 +1,6 @@
+package com.spring.staticheCalcolo.service;
+
+public interface StaticheCalcoloService {
+	public double calcola(int n1, int n2, String tipoOperazione); 
+
+}

@@ -1,0 +1,5 @@
+package designPattern.composite;
+
+public class LeafException extends Exception {
+
+}

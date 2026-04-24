@@ -1,0 +1,26 @@
+package designPattern.composite;
+
+import java.util.List;
+
+public class Zona extends SettoreComponent {
+	private List<String> posti; 
+	
+
+	public Zona(List<SettoreComponent> contiene,List<String> posti) {
+		super(contiene);
+		this.posti = posti;
+	}
+
+	@Override
+	public void add(SettoreComponent settoreComponent) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public SettoreComponent removeSettore(SettoreComponent sc) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}
