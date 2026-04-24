@@ -1,0 +1,11 @@
+Filtro automobili
+
+Si vuole realizzare un metodo che applica dei filtri su una lista di automobili per stabilire quali siano abilitate a circolare. 
+1. Implementare la classe Automobile con marca, modello e targa.
+2. Implementare il filtro come metodo statico che 
+riceverà in input la lista di automobili e un oggetto di tipo Predicate<Automobile>, ritornerà la nuova lista di automobili (che saranno quelle abilitate a circolare)
+
+3. Scrivere la classe col main per impostare i seguenti criteri, usando la sintassi lambda
+3.1 circolano solo le auto di marca Fiat
+3,2 circolano solo le auto con targhe pari
+3.3 circolano solo le auto con targhe dispari 
